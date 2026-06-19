@@ -1,0 +1,30 @@
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.AssemblyReference.cache
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\obj\Debug\GetionFactures.Properties.Resources.resources
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.GenerateResource.cache
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\obj\Debug\GetionFactures.Form1.resources
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\bin\Debug\GetionFactures.exe.config
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\bin\Debug\GetionFactures.exe
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\bin\Debug\GetionFactures.pdb
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\obj\Debug\GetionFactures.exe
+C:\Users\pc\Documents\deploiement app\GetionFactures\GetionFactures\obj\Debug\GetionFactures.pdb
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\bin\Debug\GetionFactures.exe.config
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\bin\Debug\GetionFactures.exe
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\bin\Debug\GetionFactures.pdb
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\obj\Debug\GetionFactures.Form1.resources
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\obj\Debug\GetionFactures.Properties.Resources.resources
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.GenerateResource.cache
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\obj\Debug\GetionFactures.exe
+C:\Users\pc\Desktop\GetionFactures\GetionFactures\obj\Debug\GetionFactures.pdb
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\bin\Debug\GetionFactures.exe.config
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\bin\Debug\GetionFactures.exe
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\bin\Debug\GetionFactures.pdb
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.AssemblyReference.cache
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\obj\Debug\GetionFactures.Form1.resources
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\obj\Debug\GetionFactures.Properties.Resources.resources
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.GenerateResource.cache
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\obj\Debug\GetionFactures.csproj.CoreCompileInputs.cache
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\obj\Debug\GetionFactures.exe
+C:\Users\Abdeljalil\Downloads\GetionFactures\GetionFactures\obj\Debug\GetionFactures.pdb
